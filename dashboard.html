@@ -189,7 +189,7 @@ body {
             <p>US Market Scanner — Professional Analysis</p>
         </div>
     </div>
-    <div class="timestamp">Last updated: <span>01/12/2026 05:22:26 (Israel Time)</span></div>
+    <div class="timestamp">Last updated: <span>01/12/2026 06:33:25 (Israel Time)</span></div>
 </div>
 <div class="nav-tabs">
     <button class="nav-tab active" onclick="switchTab('sectors', this)">📂 Sectors</button>
@@ -1735,9 +1735,9 @@ body {
         </tr><tr>
             <td class="ticker-cell">SNDK</td>
             <td>$89.83</td>
-            <td class="">0.0%</td>
-            <td>142,667,243</td>
-            <td>100%</td>
+            <td class="positive">+5.24%</td>
+            <td>143,133,000</td>
+            <td>124%</td>
             <td>$102.25B</td>
         </tr><tr>
             <td class="ticker-cell">INTC</td>
@@ -2192,7 +2192,7 @@ body {
             <td class="negative">-3.43%</td>
             <td>4,158,100</td>
             <td>152%</td>
-            <td>$69.45B</td>
+            <td>$69.16B</td>
         </tr><tr>
             <td class="ticker-cell">VRTX</td>
             <td>$517.73</td>
@@ -2234,7 +2234,27 @@ body {
                     </div>
                 </div>
             </div>
-            <p class='no-data'>No signals found</p>
+            <div class="signal-card">
+        <div class="signal-header">
+            <span class="signal-ticker">IEX</span>
+            <span class="signal-price">$231.66</span>
+            <span class="tag vol-tag">Vol: 234%</span>
+            <span class="tag cap-tag">$17.02B</span>
+            
+        <span class='tag res-tag'>R: $226.55</span>
+        <span class='tag date-tag'>📅 30/11/2026</span>
+            <button class="chart-btn" onclick="toggleChart('chart_IEX_breakouts')">
+                📈 Chart
+            </button>
+        </div>
+        <div class="chart-container" id="chart_IEX_breakouts" style="display:none;">
+            <div id="chart_IEX_breakouts_plot" style="width:100%;height:420px;"></div>
+        </div>
+        <script>
+            window.__charts = window.__charts || {};
+            window.__charts['chart_IEX_breakouts'] = null;
+        </script>
+    </div>
         </div><div class="signal-section">
             <div class="signal-section-header">
                 <div class="signal-title-row">
