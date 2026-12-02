@@ -189,7 +189,7 @@ body {
             <p>US Market Scanner — Professional Analysis</p>
         </div>
     </div>
-    <div class="timestamp">Last updated: <span>02/12/2026 13:28:05 (Israel Time)</span></div>
+    <div class="timestamp">Last updated: <span>02/12/2026 14:20:48 (Israel Time)</span></div>
 </div>
 <div class="nav-tabs">
     <button class="nav-tab active" onclick="switchTab('sectors', this)">📂 Sectors</button>
@@ -2223,7 +2223,25 @@ body {
                     </div>
                 </div>
             </div>
-            <p class='no-data'>No signals found</p>
+            <div class="signal-card">
+        <div class="signal-header">
+            <span class="signal-ticker">ES</span>
+            <span class="signal-price">$71.74</span>
+            <span class="tag vol-tag">Vol: 124%</span>
+            <span class="tag cap-tag">$27.02B</span>
+            
+            <button class="chart-btn" onclick="toggleChart('chart_ES_reversals')">
+                📈 Chart
+            </button>
+        </div>
+        <div class="chart-container" id="chart_ES_reversals" style="display:none;">
+            <div id="chart_ES_reversals_plot" style="width:100%;height:420px;"></div>
+        </div>
+        <script>
+            window.__charts = window.__charts || {};
+            window.__charts['chart_ES_reversals'] = null;
+        </script>
+    </div>
         </div><div class="signal-section">
             <div class="signal-section-header">
                 <div class="signal-title-row">
@@ -2236,23 +2254,63 @@ body {
             </div>
             <div class="signal-card">
         <div class="signal-header">
-            <span class="signal-ticker">VRSN</span>
-            <span class="signal-price">$327.87</span>
-            <span class="tag vol-tag">Vol: 159%</span>
-            <span class="tag cap-tag">$29.41B</span>
+            <span class="signal-ticker">FOX</span>
+            <span class="signal-price">$61.02</span>
+            <span class="tag vol-tag">Vol: 204%</span>
+            <span class="tag cap-tag">$25.74B</span>
             
-        <span class='tag res-tag'>R: $302.18</span>
-        <span class='tag date-tag'>📅 27/11/2026</span>
-            <button class="chart-btn" onclick="toggleChart('chart_VRSN_breakouts')">
+        <span class='tag res-tag'>R: $57.72</span>
+        <span class='tag date-tag'>📅 30/11/2026</span>
+            <button class="chart-btn" onclick="toggleChart('chart_FOX_breakouts')">
                 📈 Chart
             </button>
         </div>
-        <div class="chart-container" id="chart_VRSN_breakouts" style="display:none;">
-            <div id="chart_VRSN_breakouts_plot" style="width:100%;height:420px;"></div>
+        <div class="chart-container" id="chart_FOX_breakouts" style="display:none;">
+            <div id="chart_FOX_breakouts_plot" style="width:100%;height:420px;"></div>
         </div>
         <script>
             window.__charts = window.__charts || {};
-            window.__charts['chart_VRSN_breakouts'] = null;
+            window.__charts['chart_FOX_breakouts'] = null;
+        </script>
+    </div><div class="signal-card">
+        <div class="signal-header">
+            <span class="signal-ticker">TRGP</span>
+            <span class="signal-price">$300.56</span>
+            <span class="tag vol-tag">Vol: 189%</span>
+            <span class="tag cap-tag">$64.46B</span>
+            
+        <span class='tag res-tag'>R: $288.21</span>
+        <span class='tag date-tag'>📅 01/12/2026</span>
+            <button class="chart-btn" onclick="toggleChart('chart_TRGP_breakouts')">
+                📈 Chart
+            </button>
+        </div>
+        <div class="chart-container" id="chart_TRGP_breakouts" style="display:none;">
+            <div id="chart_TRGP_breakouts_plot" style="width:100%;height:420px;"></div>
+        </div>
+        <script>
+            window.__charts = window.__charts || {};
+            window.__charts['chart_TRGP_breakouts'] = null;
+        </script>
+    </div><div class="signal-card">
+        <div class="signal-header">
+            <span class="signal-ticker">ABNB</span>
+            <span class="signal-price">$184.54</span>
+            <span class="tag vol-tag">Vol: 131%</span>
+            <span class="tag cap-tag">$110.12B</span>
+            
+        <span class='tag res-tag'>R: $174.4</span>
+        <span class='tag date-tag'>📅 27/11/2026</span>
+            <button class="chart-btn" onclick="toggleChart('chart_ABNB_breakouts')">
+                📈 Chart
+            </button>
+        </div>
+        <div class="chart-container" id="chart_ABNB_breakouts" style="display:none;">
+            <div id="chart_ABNB_breakouts_plot" style="width:100%;height:420px;"></div>
+        </div>
+        <script>
+            window.__charts = window.__charts || {};
+            window.__charts['chart_ABNB_breakouts'] = null;
         </script>
     </div>
         </div><div class="signal-section">
