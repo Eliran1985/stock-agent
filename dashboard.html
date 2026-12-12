@@ -189,7 +189,7 @@ body {
             <p>US Market Scanner — Professional Analysis</p>
         </div>
     </div>
-    <div class="timestamp">Last updated: <span>12/12/2026 08:15:17 (Israel Time)</span></div>
+    <div class="timestamp">Last updated: <span>12/12/2026 08:59:32 (Israel Time)</span></div>
 </div>
 <div class="nav-tabs">
     <button class="nav-tab active" onclick="switchTab('sectors', this)">📂 Sectors</button>
@@ -1960,6 +1960,258 @@ body {
                     </div>
                 </div>
             </div>
+        </div><div class="sector-block">
+            <div class="sector-header" onclick="toggleSector('Nasdaq_100')">
+                <div class="sector-title">
+                    <span class="sector-icon">💻</span>
+                    <h2>Nasdaq 100</h2>
+                </div>
+                <span class="toggle-icon" id="icon_Nasdaq_100">▼</span>
+            </div>
+            <div class="sector-content" id="sector_Nasdaq_100">
+                <div class="tables-grid">
+                    <div class="table-block">
+                        <h3 class="table-title volume-title">🔥 Top Volume</h3>
+                        <table class="data-table" id="vol_Nasdaq_100">
+        <thead><tr>
+            <th>Ticker</th><th>Price</th><th>Change</th>
+            <th>Volume</th><th>Vol%</th><th>Mkt Cap</th>
+        </tr></thead>
+        <tbody><tr>
+            <td class="ticker-cell">NVDA</td>
+            <td>$127.53</td>
+            <td class="positive">+1.56%</td>
+            <td>272,607,300</td>
+            <td>99%</td>
+            <td>$3060.72B</td>
+        </tr><tr>
+            <td class="ticker-cell">INTC</td>
+            <td>$54.65</td>
+            <td class="positive">+2.57%</td>
+            <td>80,176,400</td>
+            <td>98%</td>
+            <td>$290.46B</td>
+        </tr><tr>
+            <td class="ticker-cell">NFLX</td>
+            <td>$61.89</td>
+            <td class="positive">+3.17%</td>
+            <td>60,746,100</td>
+            <td>160%</td>
+            <td>$254.14B</td>
+        </tr><tr>
+            <td class="ticker-cell">AVGO</td>
+            <td>$350.8</td>
+            <td class="positive">+8.72%</td>
+            <td>59,564,400</td>
+            <td>148%</td>
+            <td>$1674.59B</td>
+        </tr><tr>
+            <td class="ticker-cell">GOOGL</td>
+            <td>$268.85</td>
+            <td class="negative">-1.15%</td>
+            <td>44,794,600</td>
+            <td>132%</td>
+            <td>$3305.24B</td>
+        </tr><tr>
+            <td class="ticker-cell">MU</td>
+            <td>$756.75</td>
+            <td class="positive">+6.62%</td>
+            <td>43,327,400</td>
+            <td>110%</td>
+            <td>$858.86B</td>
+        </tr><tr>
+            <td class="ticker-cell">AAPL</td>
+            <td>$338.65</td>
+            <td class="negative">-0.81%</td>
+            <td>41,301,200</td>
+            <td>114%</td>
+            <td>$4921.32B</td>
+        </tr><tr>
+            <td class="ticker-cell">RIVN</td>
+            <td>$11.98</td>
+            <td class="positive">+8.81%</td>
+            <td>41,227,900</td>
+            <td>105%</td>
+            <td>$17.73B</td>
+        </tr><tr>
+            <td class="ticker-cell">AMZN</td>
+            <td>$252.39</td>
+            <td class="positive">+1.0%</td>
+            <td>36,189,700</td>
+            <td>112%</td>
+            <td>$2729.13B</td>
+        </tr><tr>
+            <td class="ticker-cell">TSLA</td>
+            <td>$349.17</td>
+            <td class="positive">+0.37%</td>
+            <td>31,165,600</td>
+            <td>72%</td>
+            <td>$1380.18B</td>
+        </tr></tbody>
+    </table>
+                    </div>
+                    <div class="table-block">
+                        <h3 class="table-title gainers-title">📈 Top Gainers</h3>
+                        <table class="data-table" id="gain_Nasdaq_100">
+        <thead><tr>
+            <th>Ticker</th><th>Price</th><th>Change</th>
+            <th>Volume</th><th>Vol%</th><th>Mkt Cap</th>
+        </tr></thead>
+        <tbody><tr>
+            <td class="ticker-cell">RIVN</td>
+            <td>$11.98</td>
+            <td class="positive">+8.81%</td>
+            <td>41,227,900</td>
+            <td>105%</td>
+            <td>$17.73B</td>
+        </tr><tr>
+            <td class="ticker-cell">AVGO</td>
+            <td>$350.8</td>
+            <td class="positive">+8.72%</td>
+            <td>59,564,400</td>
+            <td>148%</td>
+            <td>$1674.59B</td>
+        </tr><tr>
+            <td class="ticker-cell">MU</td>
+            <td>$756.75</td>
+            <td class="positive">+6.62%</td>
+            <td>43,327,400</td>
+            <td>110%</td>
+            <td>$858.86B</td>
+        </tr><tr>
+            <td class="ticker-cell">META</td>
+            <td>$687.34</td>
+            <td class="positive">+5.85%</td>
+            <td>22,256,400</td>
+            <td>135%</td>
+            <td>$1757.01B</td>
+        </tr><tr>
+            <td class="ticker-cell">ASML</td>
+            <td>$1313.11</td>
+            <td class="positive">+5.3%</td>
+            <td>1,768,600</td>
+            <td>92%</td>
+            <td>$506.1B</td>
+        </tr><tr>
+            <td class="ticker-cell">AMAT</td>
+            <td>$309.87</td>
+            <td class="positive">+4.37%</td>
+            <td>7,129,100</td>
+            <td>106%</td>
+            <td>$245.91B</td>
+        </tr><tr>
+            <td class="ticker-cell">KLAC</td>
+            <td>$142.1</td>
+            <td class="positive">+4.29%</td>
+            <td>9,825,400</td>
+            <td>101%</td>
+            <td>$185.15B</td>
+        </tr><tr>
+            <td class="ticker-cell">EBAY</td>
+            <td>$105.62</td>
+            <td class="positive">+4.14%</td>
+            <td>7,504,300</td>
+            <td>142%</td>
+            <td>$46.37B</td>
+        </tr><tr>
+            <td class="ticker-cell">MCHP</td>
+            <td>$59.5</td>
+            <td class="positive">+4.02%</td>
+            <td>12,739,400</td>
+            <td>99%</td>
+            <td>$32.38B</td>
+        </tr><tr>
+            <td class="ticker-cell">ON</td>
+            <td>$63.77</td>
+            <td class="positive">+3.41%</td>
+            <td>8,849,100</td>
+            <td>97%</td>
+            <td>$24.82B</td>
+        </tr></tbody>
+    </table>
+                    </div>
+                    <div class="table-block">
+                        <h3 class="table-title losers-title">📉 Top Losers</h3>
+                        <table class="data-table" id="loss_Nasdaq_100">
+        <thead><tr>
+            <th>Ticker</th><th>Price</th><th>Change</th>
+            <th>Volume</th><th>Vol%</th><th>Mkt Cap</th>
+        </tr></thead>
+        <tbody><tr>
+            <td class="ticker-cell">FANG</td>
+            <td>$170.04</td>
+            <td class="negative">-5.8%</td>
+            <td>4,710,000</td>
+            <td>195%</td>
+            <td>$47.47B</td>
+        </tr><tr>
+            <td class="ticker-cell">DDOG</td>
+            <td>$165.35</td>
+            <td class="negative">-5.19%</td>
+            <td>18,722,000</td>
+            <td>234%</td>
+            <td>$59.7B</td>
+        </tr><tr>
+            <td class="ticker-cell">TEAM</td>
+            <td>$122.23</td>
+            <td class="negative">-4.88%</td>
+            <td>3,427,800</td>
+            <td>121%</td>
+            <td>$30.78B</td>
+        </tr><tr>
+            <td class="ticker-cell">CEG</td>
+            <td>$225.93</td>
+            <td class="negative">-3.1%</td>
+            <td>7,044,600</td>
+            <td>176%</td>
+            <td>$79.44B</td>
+        </tr><tr>
+            <td class="ticker-cell">XEL</td>
+            <td>$75.51</td>
+            <td class="negative">-3.07%</td>
+            <td>9,906,300</td>
+            <td>95%</td>
+            <td>$48.47B</td>
+        </tr><tr>
+            <td class="ticker-cell">COIN</td>
+            <td>$97.53</td>
+            <td class="negative">-3.04%</td>
+            <td>6,268,500</td>
+            <td>57%</td>
+            <td>$25.82B</td>
+        </tr><tr>
+            <td class="ticker-cell">HOOD</td>
+            <td>$67.13</td>
+            <td class="negative">-2.99%</td>
+            <td>17,024,200</td>
+            <td>89%</td>
+            <td>$60.45B</td>
+        </tr><tr>
+            <td class="ticker-cell">AEP</td>
+            <td>$121.17</td>
+            <td class="negative">-2.34%</td>
+            <td>3,425,900</td>
+            <td>91%</td>
+            <td>$65.98B</td>
+        </tr><tr>
+            <td class="ticker-cell">EXC</td>
+            <td>$43.6</td>
+            <td class="negative">-1.89%</td>
+            <td>8,832,700</td>
+            <td>119%</td>
+            <td>$45.12B</td>
+        </tr><tr>
+            <td class="ticker-cell">GILD</td>
+            <td>$166.23</td>
+            <td class="negative">-1.87%</td>
+            <td>6,509,600</td>
+            <td>94%</td>
+            <td>$206.18B</td>
+        </tr></tbody>
+    </table>
+                    </div>
+                </div>
+            </div>
         </div></div>
     <div class="tab-content" id="tab-signals"><div class="signal-section">
             <div class="signal-section-header">
@@ -1971,7 +2223,25 @@ body {
                     </div>
                 </div>
             </div>
-            <p class='no-data'>No signals found</p>
+            <div class="signal-card">
+        <div class="signal-header">
+            <span class="signal-ticker">XYL</span>
+            <span class="signal-price">$96.09</span>
+            <span class="tag vol-tag">Vol: 91%</span>
+            <span class="tag cap-tag">$22.04B</span>
+            
+            <button class="chart-btn" onclick="toggleChart('chart_XYL_reversals')">
+                📈 Chart
+            </button>
+        </div>
+        <div class="chart-container" id="chart_XYL_reversals" style="display:none;">
+            <div id="chart_XYL_reversals_plot" style="width:100%;height:420px;"></div>
+        </div>
+        <script>
+            window.__charts = window.__charts || {};
+            window.__charts['chart_XYL_reversals'] = null;
+        </script>
+    </div>
         </div><div class="signal-section">
             <div class="signal-section-header">
                 <div class="signal-title-row">
@@ -1982,7 +2252,107 @@ body {
                     </div>
                 </div>
             </div>
-            <p class='no-data'>No signals found</p>
+            <div class="signal-card">
+        <div class="signal-header">
+            <span class="signal-ticker">AVAV</span>
+            <span class="signal-price">$135.82</span>
+            <span class="tag vol-tag">Vol: 606%</span>
+            <span class="tag cap-tag">$6.9B</span>
+            
+        <span class='tag res-tag'>R: $130.33</span>
+        <span class='tag date-tag'>📅 09/12/2026</span>
+            <button class="chart-btn" onclick="toggleChart('chart_AVAV_breakouts')">
+                📈 Chart
+            </button>
+        </div>
+        <div class="chart-container" id="chart_AVAV_breakouts" style="display:none;">
+            <div id="chart_AVAV_breakouts_plot" style="width:100%;height:420px;"></div>
+        </div>
+        <script>
+            window.__charts = window.__charts || {};
+            window.__charts['chart_AVAV_breakouts'] = null;
+        </script>
+    </div><div class="signal-card">
+        <div class="signal-header">
+            <span class="signal-ticker">VRSK</span>
+            <span class="signal-price">$211.05</span>
+            <span class="tag vol-tag">Vol: 201%</span>
+            <span class="tag cap-tag">$27.07B</span>
+            
+        <span class='tag res-tag'>R: $206.42</span>
+        <span class='tag date-tag'>📅 10/12/2026</span>
+            <button class="chart-btn" onclick="toggleChart('chart_VRSK_breakouts')">
+                📈 Chart
+            </button>
+        </div>
+        <div class="chart-container" id="chart_VRSK_breakouts" style="display:none;">
+            <div id="chart_VRSK_breakouts_plot" style="width:100%;height:420px;"></div>
+        </div>
+        <script>
+            window.__charts = window.__charts || {};
+            window.__charts['chart_VRSK_breakouts'] = null;
+        </script>
+    </div><div class="signal-card">
+        <div class="signal-header">
+            <span class="signal-ticker">BR</span>
+            <span class="signal-price">$196.97</span>
+            <span class="tag vol-tag">Vol: 173%</span>
+            <span class="tag cap-tag">$22.28B</span>
+            
+        <span class='tag res-tag'>R: $179.6</span>
+        <span class='tag date-tag'>📅 09/12/2026</span>
+            <button class="chart-btn" onclick="toggleChart('chart_BR_breakouts')">
+                📈 Chart
+            </button>
+        </div>
+        <div class="chart-container" id="chart_BR_breakouts" style="display:none;">
+            <div id="chart_BR_breakouts_plot" style="width:100%;height:420px;"></div>
+        </div>
+        <script>
+            window.__charts = window.__charts || {};
+            window.__charts['chart_BR_breakouts'] = null;
+        </script>
+    </div><div class="signal-card">
+        <div class="signal-header">
+            <span class="signal-ticker">LH</span>
+            <span class="signal-price">$377.94</span>
+            <span class="tag vol-tag">Vol: 138%</span>
+            <span class="tag cap-tag">$30.69B</span>
+            
+        <span class='tag res-tag'>R: $315.88</span>
+        <span class='tag date-tag'>📅 09/12/2026</span>
+            <button class="chart-btn" onclick="toggleChart('chart_LH_breakouts')">
+                📈 Chart
+            </button>
+        </div>
+        <div class="chart-container" id="chart_LH_breakouts" style="display:none;">
+            <div id="chart_LH_breakouts_plot" style="width:100%;height:420px;"></div>
+        </div>
+        <script>
+            window.__charts = window.__charts || {};
+            window.__charts['chart_LH_breakouts'] = null;
+        </script>
+    </div><div class="signal-card">
+        <div class="signal-header">
+            <span class="signal-ticker">ULTA</span>
+            <span class="signal-price">$637.04</span>
+            <span class="tag vol-tag">Vol: 135%</span>
+            <span class="tag cap-tag">$26.75B</span>
+            
+        <span class='tag res-tag'>R: $644.94</span>
+        <span class='tag date-tag'>📅 09/12/2026</span>
+            <button class="chart-btn" onclick="toggleChart('chart_ULTA_breakouts')">
+                📈 Chart
+            </button>
+        </div>
+        <div class="chart-container" id="chart_ULTA_breakouts" style="display:none;">
+            <div id="chart_ULTA_breakouts_plot" style="width:100%;height:420px;"></div>
+        </div>
+        <script>
+            window.__charts = window.__charts || {};
+            window.__charts['chart_ULTA_breakouts'] = null;
+        </script>
+    </div>
         </div><div class="signal-section">
             <div class="signal-section-header">
                 <div class="signal-title-row">
