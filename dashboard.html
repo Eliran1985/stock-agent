@@ -189,7 +189,7 @@ body {
             <p>US Market Scanner — Professional Analysis</p>
         </div>
     </div>
-    <div class="timestamp">Last updated: <span>15/12/2026 12:25:59 (Israel Time)</span></div>
+    <div class="timestamp">Last updated: <span>15/12/2026 13:16:03 (Israel Time)</span></div>
 </div>
 <div class="nav-tabs">
     <button class="nav-tab active" onclick="switchTab('sectors', this)">📂 Sectors</button>
@@ -2223,7 +2223,25 @@ body {
                     </div>
                 </div>
             </div>
-            <p class='no-data'>No signals found</p>
+            <div class="signal-card">
+        <div class="signal-header">
+            <span class="signal-ticker">RCL</span>
+            <span class="signal-price">$316.0</span>
+            <span class="tag vol-tag">Vol: 80%</span>
+            <span class="tag cap-tag">$84.52B</span>
+            
+            <button class="chart-btn" onclick="toggleChart('chart_RCL_reversals')">
+                📈 Chart
+            </button>
+        </div>
+        <div class="chart-container" id="chart_RCL_reversals" style="display:none;">
+            <div id="chart_RCL_reversals_plot" style="width:100%;height:420px;"></div>
+        </div>
+        <script>
+            window.__charts = window.__charts || {};
+            window.__charts['chart_RCL_reversals'] = null;
+        </script>
+    </div>
         </div><div class="signal-section">
             <div class="signal-section-header">
                 <div class="signal-title-row">
